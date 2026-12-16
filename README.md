@@ -7,7 +7,7 @@ SpamScope checks any website's spam risk in one click and explains every point o
 ## Get SpamScope
 
 - **Firefox:** https://addons.mozilla.org/en-US/firefox/addon/spamscope-risk-checker/
-- **Microsoft Edge:** https://microsoftedge.microsoft.com/addons/detail/spamscope-website-spam-/chgnpgkgkcmjkkmgliakokbccphkaeha
+- **Microsoft Edge:** https://microsoftedge.microsoft.com/addons/detail/chgnpgkgkcmjkkmgliakokbccphkaeha
 - **Chrome:** download `spamscope-chrome.zip` from the [latest release](https://github.com/digitalgrowth782-coder/spamscope/releases/latest)
 
 ## What SpamScope checks
